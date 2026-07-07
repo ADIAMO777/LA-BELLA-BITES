@@ -4,59 +4,387 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La-Bella-Bite</title>
+    <meta name="description" content="La Bella Bites — Handmade Italian flavours, wood-fired pizza, and signature pastas served in a cozy atmosphere.">
+    <title>La Bella Bites — Italian Restaurant</title>
     <link rel="stylesheet" href="bella.css">
 </head>
 
 <body>
-    <header class="navbar">
+
+    <header class="navbar" id="navbar">
         <h1>La Bella Bites</h1>
-        <nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav id="navMenu">
             <ul>
-                <a href="index.html">Home</a>
-                <a href="#menu">Menu</a>
-                <a href="#contact">Contact</a>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reservation">Reserve</a></li>
             </ul>
         </nav>
     </header>
-    <section class="main">
-        <div>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-badge">Est. 2018 · Authentic Italian</span>
             <h2>Handmade Italian Flavours, Served With a Smile</h2>
-            <p>Welcome to la Bella Bites- cozy vibes, fresh ingredients and recipes passed down through generations.
-                <br> come taste our special wood-fired pizza and signature pastas
-            </p>
-            <a id="menu" class="button" href="file2.html"> see our menu</a>
-            <br>
-        </div>
-        <div class="image">
-            <img src="food_1.png" alt="diff type of food" width="600" height="400">
+            <p>Welcome to La Bella Bites — cozy vibes, fresh ingredients, and recipes passed down through generations. Come taste our wood-fired pizza and signature pastas.</p>
+            <div class="hero-buttons">
+                <a class="btn btn-primary" href="menu.html">View Our Menu</a>
+                <a class="btn btn-outline" href="#reservation">Reserve a Table</a>
+            </div>
         </div>
     </section>
 
-    <section class="container">
-        <div class="card">
-            <h4>Fresh ingredients</h4>
-            <p>Locally-sourced produce and house-made sauces everyday.</p>
-        </div>
-        <div class="card">
-            <h4>Cozy Atmosphere</h4>
-            <p>small dining room with warm light -perfect for friends & family</p>
-        </div>
-        <div class="card">
-            <h4>Daily specials</h4>
-            <p>Ask out staff about today`s chef special or the wine pairing</p>
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="about-grid">
+            <div class="about-text">
+                <span class="section-label">Our Story</span>
+                <h2>A Little Slice of Italy in Every Bite</h2>
+                <p>La Bella Bites started as a family dream — bringing the warmth of a traditional Italian kitchen to our neighbourhood. Every dish is prepared with love, using recipes handed down through three generations.</p>
+                <p>From our wood-fired oven to our house-made sauces, we believe great food starts with great ingredients. We source locally wherever we can and import the finest Italian staples for that authentic taste.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <strong>15+</strong>
+                        <span>Signature Dishes</span>
+                    </div>
+                    <div class="stat">
+                        <strong>7</strong>
+                        <span>Years of Service</span>
+                    </div>
+                    <div class="stat">
+                        <strong>4.9★</strong>
+                        <span>Guest Rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-images">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80" alt="Chef preparing fresh Italian pasta">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&q=80" alt="Cozy restaurant dining room">
+                <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=400&q=80" alt="Fresh ingredients on kitchen counter">
+            </div>
         </div>
     </section>
-    <h2 id="contact">Contact & Reservations</h2>
-    <p>📧 Email: <a href="mailto:">hello@labellabites.example</a>
-        <br>
-        📱 phone: <a href="tel:+234">(555)123-4567</a>
-    </p>
-    <br>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="section-header">
+            <span class="section-label">Why Dine With Us</span>
+            <h2>The La Bella Experience</h2>
+            <p>More than a meal — it's a moment to savour with the people you love.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🌿</div>
+                <h4>Fresh Ingredients</h4>
+                <p>Locally-sourced produce and house-made sauces prepared fresh every single day.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🕯️</div>
+                <h4>Cozy Atmosphere</h4>
+                <p>Intimate dining room with warm lighting — perfect for friends, family, and date nights.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⭐</div>
+                <h4>Daily Specials</h4>
+                <p>Ask our staff about today's chef special or the perfect wine pairing for your meal.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Dishes -->
+    <section class="featured" id="menu">
+        <div class="section-header">
+            <span class="section-label">From Our Kitchen</span>
+            <h2>Chef's Favourites</h2>
+            <p>A taste of what awaits you — handcrafted with passion and served with pride.</p>
+        </div>
+        <div class="dishes-grid">
+            <article class="dish-card">
+                <div class="dish-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600&q=80" alt="Margherita pizza with fresh basil">
+                </div>
+                <div class="dish-card-body">
+                    <h4>Margherita Pizza <span class="dish-price">₦3,500</span></h4>
+                    <p>San Marzano tomatoes, fresh mozzarella, basil, and extra-virgin olive oil from our wood-fired oven.</p>
+                </div>
+            </article>
+            <article class="dish-card">
+                <div class="dish-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&q=80" alt="Creamy truffle mushroom pasta">
+                </div>
+                <div class="dish-card-body">
+                    <h4>Truffle Mushroom Pasta <span class="dish-price">₦4,200</span></h4>
+                    <p>Tagliatelle tossed with creamy truffle sauce and roasted wild mushrooms.</p>
+                </div>
+            </article>
+            <article class="dish-card">
+                <div class="dish-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=80" alt="Classic tiramisu dessert">
+                </div>
+                <div class="dish-card-body">
+                    <h4>Tiramisu <span class="dish-price">₦1,800</span></h4>
+                    <p>Classic layered espresso-soaked ladyfingers with rich mascarpone cream.</p>
+                </div>
+            </article>
+        </div>
+        <div class="section-cta">
+            <a class="btn btn-primary" href="menu.html">See Full Menu</a>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" id="gallery">
+        <div class="section-header">
+            <span class="section-label">Gallery</span>
+            <h2>A Feast for the Eyes</h2>
+            <p>Glimpses of our kitchen, dining room, and the dishes our guests love most.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item large">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Elegant plated Italian dish">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80" alt="Wood-fired pizza close-up">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1476224207421-908ac28b8abb?w=400&q=80" alt="Fresh pasta being served">
+            </div>
+            <div class="gallery-item wide">
+                <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800&q=80" alt="Warm restaurant interior at night">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&q=80" alt="Stack of fluffy pancakes with berries">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&q=80" alt="Grilled steak with sides">
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="section-header">
+            <span class="section-label">Guest Reviews</span>
+            <h2>What Our Guests Say</h2>
+            <p>Real stories from people who've shared a table with us.</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <blockquote>"The Margherita pizza is absolutely incredible — crispy crust, perfect cheese pull. Best Italian food in town!"</blockquote>
+                <div class="testimonial-author">Amara O.<span>Regular Guest</span></div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <blockquote>"Cozy atmosphere, friendly staff, and the truffle pasta is to die for. We come here every anniversary."</blockquote>
+                <div class="testimonial-author">James &amp; Priya K.<span>Anniversary Diners</span></div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <blockquote>"Felt like dining in a little trattoria in Rome. The tiramisu alone is worth the visit. Highly recommend!"</blockquote>
+                <div class="testimonial-author">David M.<span>Food Blogger</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Reservation -->
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <span class="section-label">Visit Us</span>
+            <h2>Contact &amp; Reservations</h2>
+            <p>We'd love to welcome you. Book a table or reach out with any questions.</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <div>
+                        <strong>Email</strong>
+                        <a href="mailto:hello@labellabites.example">hello@labellabites.example</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📱</span>
+                    <div>
+                        <strong>Phone</strong>
+                        <a href="tel:+15551234567">(555) 123-4567</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <div>
+                        <strong>Address</strong>
+                        <p>42 Via Roma Street, Lagos, Nigeria</p>
+                    </div>
+                </div>
+                <h3 style="margin-top: 2rem;">Opening Hours</h3>
+                <table class="hours-table">
+                    <tr><td>Monday – Thursday</td><td>11:00 AM – 10:00 PM</td></tr>
+                    <tr><td>Friday – Saturday</td><td>11:00 AM – 11:00 PM</td></tr>
+                    <tr><td>Sunday</td><td>12:00 PM – 9:00 PM</td></tr>
+                </table>
+            </div>
+
+            <div class="reservation-form" id="reservation">
+                <div class="form-success" id="formSuccess">
+                    <div class="form-success-icon">✓</div>
+                    <h3>Reservation Request Sent!</h3>
+                    <p>Thank you! We'll confirm your table shortly via email or phone.</p>
+                </div>
+                <div class="form-fields" id="formFields">
+                    <h3>Book a Table</h3>
+                    <p>Fill in your details and we'll get back to you within a few hours.</p>
+                    <form id="reservationForm" action="https://formsubmit.co/hello@labellabites.example" method="POST">
+                        <input type="hidden" name="_subject" value="New Table Reservation — La Bella Bites">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="text" name="_honey" style="display:none">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="Your name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="you@email.com">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567">
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Guests *</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="" disabled selected>Select guests</option>
+                                    <option value="1">1 guest</option>
+                                    <option value="2">2 guests</option>
+                                    <option value="3">3 guests</option>
+                                    <option value="4">4 guests</option>
+                                    <option value="5">5 guests</option>
+                                    <option value="6">6 guests</option>
+                                    <option value="7+">7+ guests</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Date *</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Time *</label>
+                                <select id="time" name="time" required>
+                                    <option value="" disabled selected>Select time</option>
+                                    <option value="11:00 AM">11:00 AM</option>
+                                    <option value="12:00 PM">12:00 PM</option>
+                                    <option value="1:00 PM">1:00 PM</option>
+                                    <option value="2:00 PM">2:00 PM</option>
+                                    <option value="6:00 PM">6:00 PM</option>
+                                    <option value="7:00 PM">7:00 PM</option>
+                                    <option value="8:00 PM">8:00 PM</option>
+                                    <option value="9:00 PM">9:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Special Requests</label>
+                            <textarea id="message" name="message" placeholder="Allergies, celebrations, seating preferences..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Request Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <footer class="footer">
-        <p> 2025 La Bella Bites - made with 💝 </p>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>La Bella Bites</h3>
+                <p>Handmade Italian flavours in a cozy setting. Fresh ingredients, family recipes, and a warm welcome every time you walk through our door.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="menu.html">Full Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Reservations</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter / X</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 La Bella Bites — Made with 💝</p>
+        </div>
     </footer>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const navToggle = document.getElementById('navToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('open');
+        });
+
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => navMenu.classList.remove('open'));
+        });
+
+        const dateInput = document.getElementById('date');
+        if (dateInput) {
+            dateInput.min = new Date().toISOString().split('T')[0];
+        }
+
+        const reservationForm = document.getElementById('reservationForm');
+        const formSuccess = document.getElementById('formSuccess');
+        const formFields = document.getElementById('formFields');
+        const reservationBox = document.getElementById('reservation');
+
+        if (new URLSearchParams(window.location.search).get('reserved') === '1') {
+            formFields.style.display = 'none';
+            formSuccess.classList.add('visible');
+            reservationBox.classList.add('submitted');
+        }
+
+        if (reservationForm) {
+            reservationForm.addEventListener('submit', function () {
+                const nextUrl = window.location.origin + window.location.pathname + '?reserved=1#reservation';
+                let nextInput = reservationForm.querySelector('input[name="_next"]');
+                if (!nextInput) {
+                    nextInput = document.createElement('input');
+                    nextInput.type = 'hidden';
+                    nextInput.name = '_next';
+                    reservationForm.appendChild(nextInput);
+                }
+                nextInput.value = nextUrl;
+            });
+        }
+    </script>
 
 </body>
 
