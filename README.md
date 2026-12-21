@@ -15,8 +15,8 @@ Every part of this page shows the description on how the menu are also served an
 - `contact.html` — Contact details and table reservations
 
 All pages share the responsive styles and splash screen in `bella.css`. The
-animated delivery splash appears once per browser tab; moving between pages
-does not show it again.
+animated delivery splash appears on the first visit and on each page refresh,
+but not when navigating between pages in the same tab.
 
 ## Run locally
 

@@ -666,17 +666,13 @@ section {
   overflow: hidden;
   border-radius: var(--radius);
   cursor: pointer;
+  background: var(--warm-white);
 }
 
 .gallery-item img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  transition: transform 0.5s ease;
-}
-
-.gallery-item:hover img {
-  transform: scale(1.08);
+  object-fit: contain;
 }
 
 .gallery-item::after {
@@ -1006,9 +1002,11 @@ section {
 
 .menu-item img {
   width: 140px;
+  height: 140px;
   min-height: 140px;
-  object-fit: cover;
+  object-fit: contain;
   flex-shrink: 0;
+  background: var(--cream);
 }
 
 .menu-item-content {
@@ -1179,6 +1177,7 @@ section {
   overflow: hidden;
   border-radius: var(--radius);
   position: relative;
+  background: var(--cream);
 }
 
 .gallery-page-grid figure:first-child,
@@ -1189,12 +1188,7 @@ section {
 .gallery-page-grid img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  transition: transform 0.5s ease;
-}
-
-.gallery-page-grid figure:hover img {
-  transform: scale(1.06);
+  object-fit: contain;
 }
 
 .gallery-page-grid figcaption {
@@ -1316,6 +1310,7 @@ section {
   .menu-item img {
     width: 100%;
     height: 180px;
+    min-height: 180px;
   }
 
   .menu-item-content {
