@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the food, atmosphere, and moments at La Bella Bites.">
+  <title>Gallery — La Bella Bites</title>
+  <script src="splash.js"></script>
+  <link rel="stylesheet" href="bella.css">
+</head>
+<body>
+  <div class="splash-screen" id="splashScreen" role="status" aria-label="Loading La Bella Bites">
+    <div class="splash-content">
+      <div class="splash-mark">LB</div>
+      <h2>La Bella Bites</h2>
+      <p>Preparing your Italian experience</p>
+      <div class="splash-scene" aria-hidden="true">
+        <span class="splash-food splash-food-pizza">🍕</span>
+        <span class="splash-food splash-food-pasta">🍝</span>
+        <span class="splash-food splash-food-dessert">🍰</span>
+        <div class="splash-road"></div>
+        <div class="delivery-van">
+          <span class="van-body"><span class="van-brand">LA BELLA</span></span>
+          <span class="van-cabin"></span>
+          <span class="van-wheel van-wheel-back"></span>
+          <span class="van-wheel van-wheel-front"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <h1>La Bella Bites</h1>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    <nav id="navMenu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="testimonials.html">Reviews</a></li>
+        <li><a href="contact.html">Reserve</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="inner-hero" style="--inner-hero-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=80')">
+    <div>
+      <span class="hero-badge">Inside La Bella</span>
+      <h2>A Feast for the Eyes</h2>
+      <p>Beautiful plates, warm evenings, and the moments that make dining special.</p>
+    </div>
+  </section>
+
+  <section class="gallery-page">
+    <div class="section-header">
+      <span class="section-label">Our Gallery</span>
+      <h2>Made to Be Remembered</h2>
+      <p>Take a closer look at the flavours and atmosphere waiting for you.</p>
+    </div>
+    <div class="gallery-page-grid">
+      <figure><img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=900&q=80" alt="Fresh Margherita pizza"><figcaption>Wood-fired Margherita</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700&q=80" alt="Warm restaurant dining room"><figcaption>Our dining room</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=700&q=80" alt="Creamy pasta"><figcaption>House-made pasta</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=700&q=80" alt="Restaurant kitchen"><figcaption>The heart of the restaurant</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=900&q=80" alt="Tiramisu dessert"><figcaption>Classic tiramisu</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700&q=80" alt="Pepperoni pizza"><figcaption>Fresh from the oven</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700&q=80" alt="A table filled with freshly prepared dishes"><figcaption>Gather around the table</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?w=700&q=80" alt="Fresh pasta with tomato sauce"><figcaption>Pasta made with care</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=700&q=80" alt="Colourful Mediterranean salad"><figcaption>Fresh seasonal ingredients</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=700&q=80" alt="Grilled food prepared for sharing"><figcaption>Made for sharing</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?w=700&q=80" alt="A freshly served meal"><figcaption>A little something delicious</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=700&q=80" alt="Chef preparing a dish in the kitchen"><figcaption>From our kitchen to your table</figcaption></figure>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand"><h3>La Bella Bites</h3><p>Handmade Italian flavours in a cozy setting. Fresh ingredients, family recipes, and a warm welcome.</p></div>
+      <div class="footer-links"><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">Our Story</a></li><li><a href="menu.html">Full Menu</a></li><li><a href="testimonials.html">Guest Reviews</a></li></ul></div>
+      <div class="footer-links"><h4>Visit</h4><ul><li><a href="contact.html">Reservations</a></li><li><a href="mailto:oladipupod913@gmail.com">Email Us</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 La Bella Bites — Made with 💝</p></div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+    navToggle.addEventListener('click', () => navMenu.classList.toggle('open'));
+    navMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navMenu.classList.remove('open')));
+  </script>
+</body>
+</html>

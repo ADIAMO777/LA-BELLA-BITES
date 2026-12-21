@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact La Bella Bites or reserve a table for your next Italian meal.">
+  <title>Contact & Reserve — La Bella Bites</title>
+  <script src="splash.js"></script>
+  <link rel="stylesheet" href="bella.css">
+</head>
+<body>
+  <div class="splash-screen" id="splashScreen" role="status" aria-label="Loading La Bella Bites">
+    <div class="splash-content">
+      <div class="splash-mark">LB</div>
+      <h2>La Bella Bites</h2>
+      <p>Preparing your Italian experience</p>
+      <div class="splash-scene" aria-hidden="true">
+        <span class="splash-food splash-food-pizza">🍕</span>
+        <span class="splash-food splash-food-pasta">🍝</span>
+        <span class="splash-food splash-food-dessert">🍰</span>
+        <div class="splash-road"></div>
+        <div class="delivery-van">
+          <span class="van-body"><span class="van-brand">LA BELLA</span></span>
+          <span class="van-cabin"></span>
+          <span class="van-wheel van-wheel-back"></span>
+          <span class="van-wheel van-wheel-front"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <h1>La Bella Bites</h1>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    <nav id="navMenu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="testimonials.html">Reviews</a></li>
+        <li><a href="contact.html">Reserve</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="inner-hero" style="--inner-hero-image: url('https://images.unsplash.com/photo-1552566626-52f8b828add9?w=1920&q=80')">
+    <div>
+      <span class="hero-badge">Reservations</span>
+      <h2>Come Share a Table</h2>
+      <p>Planning a casual lunch or a special celebration? We'd love to welcome you.</p>
+    </div>
+  </section>
+
+  <section class="contact-page">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <div class="contact-item"><span class="contact-icon">📧</span><div><strong>Email</strong><a href="mailto:oladipupod913@gmail.com">oladipupod913@gmail.com</a></div></div>
+        <div class="contact-item"><span class="contact-icon">📱</span><div><strong>Phone</strong><a href="tel:+2349029440091">(234) 902-944-0091</a></div></div>
+        <div class="contact-item"><span class="contact-icon">📍</span><div><strong>Address</strong><p>42 Antonio Lekki-phase 1, Lagos, Nigeria</p></div></div>
+        <h3 style="margin-top:2rem">Opening Hours</h3>
+        <table class="hours-table">
+          <tr><td>Monday – Thursday</td><td>11:00 AM – 10:00 PM</td></tr>
+          <tr><td>Friday – Saturday</td><td>11:00 AM – 11:00 PM</td></tr>
+          <tr><td>Sunday</td><td>12:00 PM – 9:00 PM</td></tr>
+        </table>
+      </div>
+
+      <div class="reservation-form" id="reservation">
+        <div class="form-success" id="formSuccess"><div class="form-success-icon">✓</div><h3>Reservation Request Sent!</h3><p>Thank you! We'll confirm your table shortly.</p></div>
+        <div class="form-fields" id="formFields">
+          <h3>Book a Table</h3>
+          <p>Fill in your details and we'll get back to you within a few hours.</p>
+          <form id="reservationForm" action="https://formsubmit.co/oladipupod913@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New Table Reservation — La Bella Bites">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" id="nextUrl">
+            <input type="text" name="_honey" style="display:none">
+            <div class="form-row">
+              <div class="form-group"><label for="name">Full Name *</label><input type="text" id="name" name="name" required placeholder="Your name"></div>
+              <div class="form-group"><label for="email">Email *</label><input type="email" id="email" name="email" required placeholder="you@email.com"></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label for="phone">Phone *</label><input type="tel" id="phone" name="phone" required placeholder="+234 9029440091"></div>
+              <div class="form-group"><label for="guests">Guests *</label><select id="guests" name="guests" required><option value="" disabled selected>Select guests</option><option>1 guest</option><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5 guests</option><option>6 guests</option><option>7+ guests</option></select></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label for="date">Date *</label><input type="date" id="date" name="date" required></div>
+              <div class="form-group"><label for="time">Time *</label><select id="time" name="time" required><option value="" disabled selected>Select time</option><option>11:00 AM</option><option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option><option>6:00 PM</option><option>7:00 PM</option><option>8:00 PM</option><option>9:00 PM</option></select></div>
+            </div>
+            <div class="form-group"><label for="message">Special Requests</label><textarea id="message" name="message" placeholder="Allergies, celebrations, seating preferences..."></textarea></div>
+            <button type="submit" class="btn btn-primary">Request Reservation</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand"><h3>La Bella Bites</h3><p>Handmade Italian flavours in a cozy setting. Fresh ingredients, family recipes, and a warm welcome.</p></div>
+      <div class="footer-links"><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">Our Story</a></li><li><a href="menu.html">Full Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="testimonials.html">Guest Reviews</a></li></ul></div>
+      <div class="footer-links"><h4>Follow Us</h4><ul><li><a href="#">Instagram</a></li><li><a href="#">Facebook</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 La Bella Bites — Made with 💝</p></div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+    navToggle.addEventListener('click', () => navMenu.classList.toggle('open'));
+    navMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navMenu.classList.remove('open')));
+    document.getElementById('date').min = new Date().toISOString().split('T')[0];
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('reserved') === '1') {
+      document.getElementById('formFields').style.display = 'none';
+      document.getElementById('formSuccess').classList.add('visible');
+      document.getElementById('reservation').classList.add('submitted');
+    }
+
+    document.getElementById('reservationForm').addEventListener('submit', () => {
+      document.getElementById('nextUrl').value =
+        window.location.origin + window.location.pathname + '?reserved=1#reservation';
+    });
+  </script>
+</body>
+</html>

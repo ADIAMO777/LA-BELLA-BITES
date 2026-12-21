@@ -8,10 +8,31 @@
       content="La Bella Bites — Handmade Italian flavours, wood-fired pizza, and signature pastas served in a cozy atmosphere."
     />
     <title>La Bella Bites — Italian Restaurant</title>
+    <script src="splash.js"></script>
     <link rel="stylesheet" href="bella.css" />
   </head>
 
   <body>
+    <div class="splash-screen" id="splashScreen" role="status" aria-label="Loading La Bella Bites">
+      <div class="splash-content">
+        <div class="splash-mark">LB</div>
+        <h2>La Bella Bites</h2>
+        <p>Preparing your Italian experience</p>
+        <div class="splash-scene" aria-hidden="true">
+          <span class="splash-food splash-food-pizza">🍕</span>
+          <span class="splash-food splash-food-pasta">🍝</span>
+          <span class="splash-food splash-food-dessert">🍰</span>
+          <div class="splash-road"></div>
+          <div class="delivery-van">
+            <span class="van-body"><span class="van-brand">LA BELLA</span></span>
+            <span class="van-cabin"></span>
+            <span class="van-wheel van-wheel-back"></span>
+            <span class="van-wheel van-wheel-front"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <header class="navbar" id="navbar">
       <h1>La Bella Bites</h1>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
@@ -22,10 +43,11 @@
       <nav id="navMenu">
         <ul>
           <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#menu">Menu</a></li>
-          <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#reservation">Reserve</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="testimonials.html">Reviews</a></li>
+          <li><a href="contact.html">Reserve</a></li>
         </ul>
       </nav>
     </header>
@@ -314,7 +336,7 @@
             <span class="contact-icon">📱</span>
             <div>
               <strong>Phone</strong>
-              <a href="tel:+23409029440091">(234) 902-944-0091</a>
+              <a href="tel:+234 9029440091">(234) 902-944-0091</a>
             </div>
           </div>
           <div class="contact-item">
@@ -467,8 +489,9 @@
           <ul>
             <li><a href="#about">About Us</a></li>
             <li><a href="menu.html">Full Menu</a></li>
-            <li><a href="#gallery">Gallery</a></li>
-            <li><a href="#contact">Reservations</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="testimonials.html">Guest Reviews</a></li>
+            <li><a href="contact.html">Reservations</a></li>
           </ul>
         </div>
         <div class="footer-links">

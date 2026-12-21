@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about La Bella Bites, our family story, and our Italian kitchen values.">
+  <title>About — La Bella Bites</title>
+  <script src="splash.js"></script>
+  <link rel="stylesheet" href="bella.css">
+</head>
+<body>
+  <div class="splash-screen" id="splashScreen" role="status" aria-label="Loading La Bella Bites">
+    <div class="splash-content">
+      <div class="splash-mark">LB</div>
+      <h2>La Bella Bites</h2>
+      <p>Preparing your Italian experience</p>
+      <div class="splash-scene" aria-hidden="true">
+        <span class="splash-food splash-food-pizza">🍕</span>
+        <span class="splash-food splash-food-pasta">🍝</span>
+        <span class="splash-food splash-food-dessert">🍰</span>
+        <div class="splash-road"></div>
+        <div class="delivery-van">
+          <span class="van-body"><span class="van-brand">LA BELLA</span></span>
+          <span class="van-cabin"></span>
+          <span class="van-wheel van-wheel-back"></span>
+          <span class="van-wheel van-wheel-front"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <h1>La Bella Bites</h1>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    <nav id="navMenu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="testimonials.html">Reviews</a></li>
+        <li><a href="contact.html">Reserve</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="inner-hero" style="--inner-hero-image: url('https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1920&q=80')">
+    <div>
+      <span class="hero-badge">Our Story</span>
+      <h2>Three Generations of Italian Hospitality</h2>
+      <p>A family kitchen built around honest ingredients, familiar recipes, and the joy of sharing a table.</p>
+    </div>
+  </section>
+
+  <section class="story-section">
+    <div class="story-intro">
+      <span class="section-label">La Bella Bites</span>
+      <h2>Where Family Recipes Meet Lagos</h2>
+      <p>What began as a family dream in 2018 has grown into a warm neighbourhood restaurant. We honour Italian tradition while making every guest feel at home in our Lagos dining room.</p>
+    </div>
+    <div class="values-grid">
+      <article class="value-card">
+        <span class="section-label">01</span>
+        <h3>Made From Scratch</h3>
+        <p>Fresh pasta, slow-cooked sauces, pizza dough, and desserts are prepared by hand in our kitchen each day.</p>
+      </article>
+      <article class="value-card">
+        <span class="section-label">02</span>
+        <h3>Local Inspiration</h3>
+        <p>We pair the best local produce with carefully sourced Italian staples for flavours that feel both authentic and familiar.</p>
+      </article>
+      <article class="value-card">
+        <span class="section-label">03</span>
+        <h3>A Place for Everyone</h3>
+        <p>From quick lunches to long celebrations, we create a relaxed experience where every guest is welcomed like family.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand"><h3>La Bella Bites</h3><p>Handmade Italian flavours in a cozy setting. Fresh ingredients, family recipes, and a warm welcome.</p></div>
+      <div class="footer-links"><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Full Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="testimonials.html">Guest Reviews</a></li></ul></div>
+      <div class="footer-links"><h4>Visit</h4><ul><li><a href="contact.html">Reservations</a></li><li><a href="mailto:oladipupod913@gmail.com">Email Us</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 La Bella Bites — Made with 💝</p></div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+    navToggle.addEventListener('click', () => navMenu.classList.toggle('open'));
+    navMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navMenu.classList.remove('open')));
+  </script>
+</body>
+</html>

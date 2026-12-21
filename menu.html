@@ -6,10 +6,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Explore the full menu at La Bella Bites — pizzas, pastas, salads, and desserts crafted with authentic Italian recipes.">
     <title>Menu — La Bella Bites</title>
+    <script src="splash.js"></script>
     <link rel="stylesheet" href="bella.css">
 </head>
 
 <body>
+    <div class="splash-screen" id="splashScreen" role="status" aria-label="Loading La Bella Bites">
+        <div class="splash-content">
+            <div class="splash-mark">LB</div>
+            <h2>La Bella Bites</h2>
+            <p>Preparing your Italian experience</p>
+            <div class="splash-scene" aria-hidden="true">
+                <span class="splash-food splash-food-pizza">🍕</span>
+                <span class="splash-food splash-food-pasta">🍝</span>
+                <span class="splash-food splash-food-dessert">🍰</span>
+                <div class="splash-road"></div>
+                <div class="delivery-van">
+                    <span class="van-body"><span class="van-brand">LA BELLA</span></span>
+                    <span class="van-cabin"></span>
+                    <span class="van-wheel van-wheel-back"></span>
+                    <span class="van-wheel van-wheel-front"></span>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <header class="navbar" id="navbar">
         <h1>La Bella Bites</h1>
@@ -21,10 +41,11 @@
         <nav id="navMenu">
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="index.html#about">About</a></li>
+                <li><a href="about.html">About</a></li>
                 <li><a href="#menu">Menu</a></li>
-                <li><a href="index.html#gallery">Gallery</a></li>
-                <li><a href="index.html#reservation">Reserve</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="testimonials.html">Reviews</a></li>
+                <li><a href="contact.html">Reserve</a></li>
             </ul>
         </nav>
     </header>
@@ -56,6 +77,20 @@
                         <p>Spicy pepperoni, mozzarella, tomato sauce, and a hint of oregano.</p>
                     </div>
                 </article>
+                <article class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=300&q=80" alt="Four cheese pizza">
+                    <div class="menu-item-content">
+                        <h4>Quattro Formaggi <span class="dish-price">₦4,500</span></h4>
+                        <p>Mozzarella, gorgonzola, parmesan, and ricotta on a crisp wood-fired base.</p>
+                    </div>
+                </article>
+                <article class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=300&q=80" alt="Vegetable pizza with fresh toppings">
+                    <div class="menu-item-content">
+                        <h4>Garden Harvest Pizza <span class="dish-price">₦4,200</span></h4>
+                        <p>Roasted peppers, mushrooms, olives, mozzarella, and fresh basil.</p>
+                    </div>
+                </article>
             </div>
         </div>
 
@@ -83,6 +118,20 @@
                         <p>Crispy breaded chicken, marinara, melted mozzarella over spaghetti.</p>
                     </div>
                 </article>
+                <article class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?w=300&q=80" alt="Spaghetti Bolognese">
+                    <div class="menu-item-content">
+                        <h4>Spaghetti Bolognese <span class="dish-price">₦3,800</span></h4>
+                        <p>Slow-simmered beef and tomato ragu tossed with spaghetti and parmesan.</p>
+                    </div>
+                </article>
+                <article class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=300&q=80" alt="Creamy pasta with herbs">
+                    <div class="menu-item-content">
+                        <h4>Creamy Alfredo <span class="dish-price">₦4,000</span></h4>
+                        <p>Fettuccine in a silky parmesan cream sauce with parsley and cracked pepper.</p>
+                    </div>
+                </article>
             </div>
         </div>
 
@@ -103,6 +152,20 @@
                         <p>Toasted ciabatta topped with tomato basil, mushroom, and olive tapenade.</p>
                     </div>
                 </article>
+                <article class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=300&q=80" alt="Fresh Mediterranean salad">
+                    <div class="menu-item-content">
+                        <h4>Mediterranean Salad <span class="dish-price">₦2,600</span></h4>
+                        <p>Crisp greens, cucumber, olives, cherry tomatoes, feta, and lemon dressing.</p>
+                    </div>
+                </article>
+                <article class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?w=300&q=80" alt="Toasted garlic bread">
+                    <div class="menu-item-content">
+                        <h4>Garlic Parmesan Bread <span class="dish-price">₦1,500</span></h4>
+                        <p>Warm toasted bread with garlic butter, herbs, and shaved parmesan.</p>
+                    </div>
+                </article>
             </div>
         </div>
 
@@ -121,6 +184,20 @@
                     <div class="menu-item-content">
                         <h4>Vanilla Panna Cotta <span class="dish-price">₦1,600</span></h4>
                         <p>Silky vanilla cream topped with seasonal berry compote.</p>
+                    </div>
+                </article>
+                <article class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300&q=80" alt="Rich chocolate cake">
+                    <div class="menu-item-content">
+                        <h4>Chocolate Torta <span class="dish-price">₦2,200</span></h4>
+                        <p>Decadent Italian chocolate cake served with a light dusting of cocoa.</p>
+                    </div>
+                </article>
+                <article class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=300&q=80" alt="Slice of cheesecake">
+                    <div class="menu-item-content">
+                        <h4>Lemon Ricotta Cheesecake <span class="dish-price">₦2,400</span></h4>
+                        <p>Light ricotta cheesecake with bright lemon and a buttery biscuit base.</p>
                     </div>
                 </article>
             </div>
@@ -149,8 +226,10 @@
                 <h4>Explore</h4>
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="index.html#gallery">Gallery</a></li>
-                    <li><a href="index.html#reservation">Reservations</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="testimonials.html">Guest Reviews</a></li>
+                    <li><a href="contact.html">Reservations</a></li>
                 </ul>
             </div>
             <div class="footer-links">

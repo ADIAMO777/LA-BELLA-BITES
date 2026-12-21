@@ -5,14 +5,39 @@
 This is a website showing our customer our menu list and how it`s made, <br>
 Every part of this page shows the description on how the menu are also served and the prices
 
+## Pages
+
+- `index.html` — Home
+- `about.html` — Our story
+- `menu.html` — Food and drinks menu
+- `gallery.html` — Restaurant and dish photos
+- `testimonials.html` — Guest reviews
+- `contact.html` — Contact details and table reservations
+
+All pages share the responsive styles and splash screen in `bella.css`. The
+animated delivery splash appears once per browser tab; moving between pages
+does not show it again.
+
+## Run locally
+
+Open the project folder in VS Code and use the **Live Server** extension, or run
+`py -m http.server 8000` in the project folder. Then visit
+`http://localhost:8000` in your browser.
+
 - Fresh ingredients
 - Cozy Atmosphere
 - Daily specials
-- Margeherita pizza
+- Margherita Pizza
+- Quattro Formaggi Pizza
+- Garden Harvest Pizza
 - Truffle Mushroom Pasta
+- Spaghetti Bolognese
+- Creamy Alfredo
 - Caprese Salad
+- Mediterranean Salad
 - Wood-Fired Meatball Sub😉
 - Tiramisu
+- Chocolate Torta
 
 ## Tools in creating this project:
 
