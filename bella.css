@@ -328,6 +328,15 @@ a {
   color: var(--terracotta);
 }
 
+.navbar nav a[aria-current="page"] {
+  color: var(--terracotta);
+  font-weight: 600;
+}
+
+.navbar nav a[aria-current="page"]::after {
+  width: 100%;
+}
+
 .navbar nav a:hover::after {
   width: 100%;
 }
