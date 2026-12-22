@@ -74,7 +74,6 @@
           <p>Fill in your details and we'll get back to you within a few hours.</p>
           <form id="reservationForm" action="https://formsubmit.co/oladipupod913@gmail.com" method="POST">
             <input type="hidden" name="_subject" value="New Table Reservation — La Bella Bites">
-            <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_next" id="nextUrl">
             <input type="text" name="_honey" style="display:none">
             <div class="form-row">
@@ -117,14 +116,20 @@
 
     const params = new URLSearchParams(window.location.search);
     if (params.get('reserved') === '1') {
-      document.getElementById('formFields').style.display = 'none';
       document.getElementById('formSuccess').classList.add('visible');
-      document.getElementById('reservation').classList.add('submitted');
+      params.delete('reserved');
+      const query = params.toString();
+      const cleanUrl = window.location.pathname + (query ? `?${query}` : '') + window.location.hash;
+      window.history.replaceState({}, '', cleanUrl);
     }
 
-    document.getElementById('reservationForm').addEventListener('submit', () => {
+    const reservationForm = document.getElementById('reservationForm');
+    reservationForm.addEventListener('submit', () => {
       document.getElementById('nextUrl').value =
         window.location.origin + window.location.pathname + '?reserved=1#reservation';
+      const submitButton = reservationForm.querySelector('button[type="submit"]');
+      submitButton.disabled = true;
+      submitButton.textContent = 'Sending…';
     });
   </script>
 </body>

@@ -915,6 +915,13 @@ section {
   cursor: pointer;
 }
 
+.reservation-form .btn:disabled {
+  cursor: wait;
+  opacity: 0.75;
+  transform: none;
+  box-shadow: none;
+}
+
 .form-success {
   display: none;
   text-align: center;
@@ -923,10 +930,6 @@ section {
 
 .form-success.visible {
   display: block;
-}
-
-.reservation-form.submitted .form-fields {
-  display: none;
 }
 
 .form-success-icon {
