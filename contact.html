@@ -72,10 +72,10 @@
         <div class="form-fields" id="formFields">
           <h3>Book a Table</h3>
           <p>Fill in your details and we'll get back to you within a few hours.</p>
-          <form id="reservationForm" action="https://formsubmit.co/oladipupod913@gmail.com" method="POST">
+          <form id="reservationForm" action="https://formsubmit.co/ajax/oladipupod913@gmail.com" method="POST">
             <input type="hidden" name="_subject" value="New Table Reservation — La Bella Bites">
-            <input type="hidden" name="_next" id="nextUrl">
             <input type="text" name="_honey" style="display:none">
+            <p class="form-error" id="formError" role="alert" hidden></p>
             <div class="form-row">
               <div class="form-group"><label for="name">Full Name *</label><input type="text" id="name" name="name" required placeholder="Your name"></div>
               <div class="form-group"><label for="email">Email *</label><input type="email" id="email" name="email" required placeholder="you@email.com"></div>
@@ -124,12 +124,43 @@
     }
 
     const reservationForm = document.getElementById('reservationForm');
-    reservationForm.addEventListener('submit', () => {
-      document.getElementById('nextUrl').value =
-        window.location.origin + window.location.pathname + '?reserved=1#reservation';
+    const formSuccess = document.getElementById('formSuccess');
+    let isSubmitting = false;
+    reservationForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (isSubmitting) return;
+      isSubmitting = true;
       const submitButton = reservationForm.querySelector('button[type="submit"]');
+      const formError = document.getElementById('formError');
+      formSuccess.classList.remove('visible');
+      formError.hidden = true;
+      formError.textContent = '';
       submitButton.disabled = true;
       submitButton.textContent = 'Sending…';
+
+      try {
+        const response = await fetch(reservationForm.action, {
+          method: 'POST',
+          body: new FormData(reservationForm),
+          headers: { Accept: 'application/json' }
+        });
+
+        if (!response.ok) {
+          throw new Error(`FormSubmit returned ${response.status}`);
+        }
+
+        reservationForm.reset();
+        formSuccess.classList.add('visible');
+      } catch (error) {
+        console.error('Unable to confirm reservation submission:', error);
+        formError.textContent =
+          'We could not confirm whether your request was received. Please contact us before resubmitting to avoid a duplicate reservation.';
+        formError.hidden = false;
+      } finally {
+        isSubmitting = false;
+        submitButton.disabled = false;
+        submitButton.textContent = 'Request Reservation';
+      }
     });
   </script>
 </body>

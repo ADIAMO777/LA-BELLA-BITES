@@ -947,6 +947,11 @@ section {
   font-size: 0.95rem;
 }
 
+.form-error {
+  color: #b42318;
+  margin: 0 0 1rem;
+}
+
 /* ── Menu page ── */
 .menu-hero {
   position: relative;
