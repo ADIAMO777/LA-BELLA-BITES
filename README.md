@@ -24,6 +24,8 @@ Open the project folder in VS Code and use the **Live Server** extension, or run
 `py -m http.server 8000` in the project folder. Then visit
 `http://localhost:8000` in your browser.
 
+If you prefer npm, run `npm start`. It uses Python's built-in static server.
+
 - Fresh ingredients
 - Cozy Atmosphere
 - Daily specials
