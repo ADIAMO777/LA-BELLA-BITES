@@ -1,0 +1,10 @@
+{
+  "name": "la-bella-bites",
+  "version": "1.0.0",
+  "private": true,
+  "description": "La Bella Bites static restaurant website",
+  "dependencies": {},
+  "scripts": {
+    "start": "py -m http.server 8000"
+  }
+}
